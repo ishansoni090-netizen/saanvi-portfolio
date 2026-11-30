@@ -1,0 +1,128 @@
+I will upload a set of relevant images, including certificates, project photos, event/workshop photos, academic/professional photos, and other portfolio-related images.
+
+Please carefully analyze **every uploaded image** and match it with the information already present in my portfolio/CV. Do NOT randomly place images. Each image should be used only where it is relevant and should strengthen the content of that particular section.
+
+### 1. Analyze and Match Images
+
+* Read the visible text/content in each uploaded image.
+* Identify what each certificate, project, workshop, internship, achievement, event, or activity represents.
+* Match each image with the corresponding information already present on my website/CV.
+* If an image clearly corresponds to a project, workshop, internship, achievement, education, or extracurricular activity, place it in that exact section.
+* Avoid duplicate images unless there is a genuine reason to use them.
+* Do not invent information that is not present in the uploaded images or my existing portfolio.
+
+### 2. Place Images in Significant Locations
+
+Use the images strategically throughout the website rather than putting them all into one gallery.
+
+For example:
+
+* **About/Profile:** Use an appropriate professional profile photo if provided.
+* **Education:** Use relevant academic/education-related images only if available.
+* **Projects:** Place project photos next to the corresponding project descriptions.
+* **Internships/Experience:** Place relevant internship/experience evidence in the corresponding experience cards.
+* **Workshops/Certifications:** Place certificates with the correct workshop/course/certification.
+* **Achievements:** Place relevant achievement certificates/photos here.
+* **Activities/Events:** Use event, MUN, volunteering, poster presentation, or participation photos in the relevant section.
+* **Skills:** Do not clutter the skills section with unrelated images.
+* **Career Goals:** Keep this section clean and professional; only use an image if it meaningfully supports the content.
+
+### 3. Certificate Cropping
+
+Certificates must be displayed professionally.
+
+For every certificate:
+
+* Automatically detect the actual certificate/document boundaries.
+* Crop out unnecessary surrounding background, desk/table areas, browser screenshots, blank margins, or unrelated objects.
+* Preserve the **entire certificate**, including its title, name, institution, date, signatures, logos, certificate number, and other important details.
+* Do NOT crop away any meaningful information.
+* Maintain the original aspect ratio as much as possible.
+* Do NOT stretch, squeeze, skew, or distort certificates.
+* If the certificate is photographed at an angle, correct the perspective when possible.
+* Improve readability while keeping the certificate authentic and unaltered.
+* Do not modify names, dates, grades, certificate numbers, logos, signatures, or any factual information.
+* Use a consistent presentation style for all certificates.
+
+### 4. Image Presentation
+
+Make the images look like part of a professional biotechnology student's portfolio.
+
+Use:
+
+* Consistent image dimensions within each section.
+* Clean cards or image containers.
+* Rounded corners where appropriate.
+* Subtle borders/shadows.
+* Proper spacing and alignment.
+* Responsive sizing for desktop, tablet, and mobile.
+* High-quality image rendering without unnecessary compression.
+
+Certificates should generally be displayed in a **portrait/appropriate document ratio**, while project and event photographs can use landscape or square layouts depending on their original composition.
+
+### 5. Do Not Destroy the Existing Design
+
+IMPORTANT:
+
+* Do NOT redesign the entire website.
+* Do NOT remove existing sections or information.
+* Do NOT change my CV data unless I specifically ask you to.
+* Preserve the existing color palette, typography, animations, navigation, and overall visual identity.
+* Integrate the images naturally into the current design.
+* If an existing section needs a small layout adjustment to accommodate an image, make only the necessary changes.
+
+### 6. Image Captions
+
+Where useful, add a short caption underneath an image explaining what it represents.
+
+Examples:
+
+* Project name
+* Workshop name
+* Internship/experience
+* Poster presentation
+* Certification/course name
+* Event participation
+
+Keep captions concise and professional.
+
+### 7. Image Organization
+
+Rename/reference the uploaded images using meaningful internal filenames where possible, such as:
+
+profile.jpg
+project-pulse-oximeter.jpg
+3d-bioprinting-poster.jpg
+internship-certificate.jpg
+workshop-1.jpg
+workshop-2.jpg
+achievement-certificate.jpg
+
+Do not expose unnecessary technical filenames to the visitor.
+
+### 8. Important Matching Rule
+
+Before placing an image, determine:
+
+**What is this image? → What information in my CV/portfolio does it correspond to? → Which section/card should contain it?**
+
+Only then place it.
+
+If an uploaded image cannot confidently be matched to any existing portfolio information, **do not force it into a section**. Put it in an appropriate "Additional Activities" or gallery area only if it is clearly relevant to my professional profile.
+
+### 9. Final Quality Check
+
+After integrating all images:
+
+* Check every uploaded image has been considered.
+* Check every certificate is cropped correctly.
+* Check no important certificate information has been cut off.
+* Check images are not stretched or pixelated.
+* Check image-to-section matching.
+* Check mobile responsiveness.
+* Check that images do not overlap text or buttons.
+* Check that the website still loads quickly.
+* Check accessibility by adding meaningful alt text to images.
+* Make sure the portfolio looks polished, professional, and cohesive.
+
+The final result should feel like a **real professional biotechnology student's portfolio**, where the visual evidence supports the CV instead of simply decorating the website.

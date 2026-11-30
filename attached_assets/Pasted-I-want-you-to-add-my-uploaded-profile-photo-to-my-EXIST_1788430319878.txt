@@ -1,0 +1,104 @@
+I want you to add my uploaded profile photo to my EXISTING portfolio website.
+
+IMPORTANT: Do not rebuild, redesign, or replace my existing portfolio. Modify only the necessary parts of the existing code.
+
+Use the portfolio's current design as the reference. The design has a clean, minimal, premium aesthetic with an off-white/cream background, teal accents, dark-blue typography, rounded elements, and generous whitespace.
+
+PROFILE IMAGE IMPLEMENTATION:
+
+1. HEADER AVATAR
+- Find the current circular "S" avatar/initial in the top-left navigation bar.
+- Replace the "S" with my uploaded profile image.
+- Keep exactly the same size and position.
+- Make it a perfect circle.
+- Use CSS:
+  object-fit: cover;
+  object-position: center;
+- Automatically adjust the crop so my face is clearly visible.
+- Do not stretch or distort the image.
+- Keep my head and face completely visible.
+
+2. HERO PROFILE IMAGE
+- Add the same uploaded profile photo to the large empty space on the RIGHT side of the hero/home section.
+- Keep all existing hero text on the LEFT:
+  "Saanvi Singh"
+  the biotechnology introduction
+  the existing buttons
+- Do not move, delete, rewrite, or hide the existing text.
+- Do not allow the photo to overlap the text.
+- Make the photo feel like an intentional part of the existing design.
+
+3. IMAGE FRAME
+Create a sophisticated portrait frame that matches the current website.
+
+Preferred appearance:
+- Large portrait image
+- Softly rounded corners
+- Clean minimal border
+- Very subtle shadow if appropriate
+- No flashy effects
+- No heavy filters
+- No unnecessary decorations
+
+Use:
+object-fit: cover;
+
+Automatically select the best crop and object-position so:
+- My face remains centered
+- My head is not cut off
+- There is a small amount of space above my head
+- My shoulders are naturally visible
+- Important facial features are never cropped
+
+4. RESPONSIVE DESIGN
+Make sure the image works correctly on all screen sizes.
+
+DESKTOP:
+- Profile photo stays on the RIGHT side of the hero.
+- Text remains on the LEFT.
+
+TABLET:
+- Resize the image proportionally.
+- Maintain the two-column layout if there is enough space.
+- Prevent overlap or excessive shrinking.
+
+MOBILE:
+- Convert the hero into a single-column layout.
+- Keep the text first.
+- Place the profile image below the hero text/buttons.
+- Keep the image centered.
+- Maintain a good portrait crop.
+- Never cut off my face.
+
+5. IMPORTANT TECHNICAL REQUIREMENTS
+- Use the actual uploaded profile image.
+- Do not generate or recreate my face.
+- Do not distort the image.
+- Do not change the website's existing color palette.
+- Do not change the existing typography.
+- Do not remove existing sections.
+- Do not change navigation behavior.
+- Do not change existing animations unless required for the image.
+- Keep the website fully functional.
+- Optimize the image for web loading if possible.
+- Use responsive CSS rather than hard-coded positioning that breaks on different screens.
+
+6. CODE QUALITY
+Before making changes:
+- Inspect the existing project structure.
+- Identify the current header/navbar component.
+- Identify the hero/home component.
+- Identify the existing global CSS/theme styles.
+
+Then make the smallest necessary code changes.
+
+If the uploaded image needs to be referenced from an assets/public folder, use the correct existing project convention rather than creating unnecessary new folders.
+
+After implementing:
+- Check the desktop layout.
+- Check tablet responsiveness.
+- Check mobile responsiveness.
+- Fix any overflow, overlap, or awkward cropping.
+- Make sure the profile photo looks professionally framed.
+
+The final result should look as if the profile photo was part of the original portfolio design from the beginning.

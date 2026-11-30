@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Saanvi Singh Portfolio"
+description = "A polished personal portfolio for Saanvi Singh, a B.Tech Biotechnology student at Lovely Professional University, showcasing her biomedical instrumentation project, technical skills, community engagement, certifications, event experience, achievements, and education."
+version = "1.0.0"
+id = "artifacts/saanvi-portfolio"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21938
+
+[services.development]
+run = "pnpm --filter @workspace/saanvi-portfolio run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/saanvi-portfolio", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/saanvi-portfolio/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21938"
+BASE_PATH = "/"
